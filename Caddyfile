@@ -12,3 +12,7 @@ http://onnextlabs.xyz:8080, http://www.onnextlabs.xyz:8080 {
 http://pdf-flex.onnextlabs.xyz:8080 {
     reverse_proxy pdf-flex.railway.internal:8080
 }
+
+http://dev.onnextlabs.xyz:8000 {
+    reverse_proxy proxy-rs.railway.internal:8080
+}
